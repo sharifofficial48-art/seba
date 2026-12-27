@@ -1,3 +1,4 @@
+
 window.FIREBASE_CONFIG = {
   apiKey: "AIzaSyDbzNjXl0VET9cRXYX5qCN3T_NK2b90Nc4",
   authDomain: "kalirbazar-seba.firebaseapp.com",
